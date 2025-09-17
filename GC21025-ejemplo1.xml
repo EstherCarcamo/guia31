@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="GC21025-ejemplo1.css" ?>
+<!-- ejemplo1a.xml GC21025 -->
+<fichero>
+  <ficha id="1" fechaingreso="15/10/2011">
+    <nombre>Juan</nombre>
+    <apellido>Carballo</apellido>
+    <direccion>Calle de Los Soles</direccion>
+  </ficha>
+</fichero>

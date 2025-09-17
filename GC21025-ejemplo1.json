@@ -1,0 +1,11 @@
+{
+    "ficha": {
+        "@attributes": {
+            "id": "1",
+            "fechaingreso": "15/10/2011"
+        },
+        "nombre": "Juan",
+        "apellido": "Carballo",
+        "direccion": "Calle de Los Soles"
+    }
+}

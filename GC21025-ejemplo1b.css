@@ -1,0 +1,5 @@
+/* GC21025-ejemplo1b.css GC21025 */
+fichero {background-color:red;}
+ficha {background-color:blue; display:block;} nombre {color:white; display:inline;} apellido {color:orange; display:inline;}
+direccion {color:brown;font-size:1cm; display:none;} direccion {color:pink;font-size:1cm; display:none;} email {color:greenyellow;font-size:1cm; display:none;}
+website {color:rgb(255, 0, 187);font-size:1cm; display:none;} dui{color:orange;font-size:1cm; display:none;} isssn{color:cyan;font-size:1cm; display:none;} afp{color:magenta;font-size:1cm; display:none;}
